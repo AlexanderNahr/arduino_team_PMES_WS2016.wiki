@@ -1,6 +1,6 @@
 ### Wifly General
 
-
+![](https://github.com/myhamidi/Hello-World/blob/master/Wifly%20klein.png)
 ***
 ### Wifly Modes
 [**Ad hoc**](https://en.wikipedia.org/wiki/Wireless_ad_hoc_network) mode is supported for firmware versions before 4.0 and is entered when GPIO9 (3.3V) is high at power up.   
