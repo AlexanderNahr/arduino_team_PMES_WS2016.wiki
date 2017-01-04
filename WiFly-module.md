@@ -27,6 +27,9 @@ Firmware version 4.0 and higher does not support ad hoc mode (these versions sup
 
 ### Communication with the Wifly module
 
+**Wireless Communication via telnet**
+
+**Communication via UART**
 
 ***
 ### Pin Assignment
