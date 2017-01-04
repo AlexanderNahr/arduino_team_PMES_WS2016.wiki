@@ -22,7 +22,6 @@ SoftAP mode is created with the follogwing settings:
 **IP address:** 1.2.3.4  
 **Netmask:**   255.255.0.0   
 **Gateway:** 1.2.3.4
-Firmware version 4.0 and higher does not support ad hoc mode (these versions support soft AP mode)
 ***
 
 ### Communication with the Wifly module
