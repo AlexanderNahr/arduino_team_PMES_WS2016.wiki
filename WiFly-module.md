@@ -1,6 +1,6 @@
 ### Wifly General
 
-![](https://github.com/myhamidi/Hello-World/blob/master/Wifly%20klein.png)
+![](https://github.com/myhamidi/Pictures/blob/master/Wifly%20klein.png)
 ***
 ### Wifly Modes
 [**Ad hoc**](https://en.wikipedia.org/wiki/Wireless_ad_hoc_network) mode is supported for firmware versions before 4.0 and is entered when GPIO9 (3.3V) is high at power up.   
@@ -22,6 +22,11 @@ SoftAP mode is created with the follogwing settings:
 **IP address:** 1.2.3.4  
 **Netmask:**   255.255.0.0   
 **Gateway:** 1.2.3.4
+
+**Circuit for Ad hoc / SoftAP mode:**
+
+![] (https://github.com/myhamidi/Pictures/blob/master/Aufbau%20-%20SoftAP%20mode.png)
+
 ***
 
 ### Communication with the Wifly module
@@ -32,4 +37,4 @@ SoftAP mode is created with the follogwing settings:
 
 ***
 ### Pin Assignment
-![](https://github.com/myhamidi/Hello-World/blob/master/Xbee%20Breakout%20Pinbelegung.png?raw=true)
+![](https://github.com/myhamidi/Pictures/blob/master/Xbee%20Breakout%20Pinbelegung.png)
