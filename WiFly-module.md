@@ -31,9 +31,19 @@ SoftAP mode is created with the follogwing settings:
 
 ### Communication with the Wifly module
 
-**Wireless Communication via telnet**
+**Wireless Communication via telnet**   
+Run the Wifly module in SoftAP mode. You should see a open Wi-Fi network "Wifly-EZX-XX" and be able to connect to it. 
+When connected, we can communicate with the Wifly module via [**telnet**] (https://de.wikipedia.org/wiki/Telnet) (ensure telnet is enabled on your PC). Just type into the cmd window:   
+`telnet 1.2.3.4 2000 `  
+
+Press enter and you should get the response messsage `*HELLO*` from the Wifly module:
+![](https://github.com/myhamidi/Pictures/blob/master/telnet%20-%20HELLO.PNG)  
+
+Now you can start to configure the Wifly module wirelessly. As the module is initially in data mode, you have to make the Wifly module switch to configuration mode by pressing `$$$` (no enter needed). The Wifly module responses with `CMD` to indicate it is now in configuration mode. To exit the configuration mode type in `exit` and then enter, the Wifly module will respond with `EXIT`.
+
 
 **Communication via UART**
+
 
 ***
 ### Pin Assignment
