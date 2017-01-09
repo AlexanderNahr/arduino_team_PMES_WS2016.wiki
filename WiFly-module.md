@@ -42,8 +42,11 @@ Press enter and you should get the response messsage `*HELLO*` from the Wifly mo
 Now you can start to configure the Wifly module wirelessly. As the module is initially in data mode, you have to make the Wifly module switch to configuration mode by pressing `$$$` (no enter needed). The Wifly module responses with `CMD` to indicate it is now in configuration mode. To exit the configuration mode type in `exit` and then enter, the Wifly module will respond with `EXIT`.
 
 
-**Communication via UART**
-
+**Communication via (SW) UART**   
+Communication to the Wyfly module is possible via UART on Pins (2) Tx and (3) Rx on the WiFly XBee Breakout. Communication with the Arduino can be established via the Arduino UART serial interface on Arduino Pins (0) and (1), yet this interface is already used for USB communication and you can not use the interface for UART and USB communication at the same time.   
+If you want to establish a communication to the WiFly module and be able to communicate with the Arduino Board at the same time, the UART interface has to be shifted to other Pins of the Arduino board. The SW will then create a UART communication on those Pins (= SW UART).   
+We also need to convert the logic level voltage. The WiFly module (incl. the UART interface) works with 3.3 V, whereas the Arduino Board I/O Pins work with 5 V. This can be solved with a voltage divider circuit or more convenient with a logoc level converter (for 2-6 € on amazon/ebay). So for SW UART communication with the WiFly we need the following circuit:
+![](https://github.com/myhamidi/Pictures/blob/master/Aufbau%20-%20sw%20uart.png)
 
 ***
 ### Pin Assignment
