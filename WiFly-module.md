@@ -16,7 +16,7 @@ Ad Hoc mode is created with the follogwing settings:
 [**Soft Acccess Point**] (https://en.wikipedia.org/wiki/SoftAP) mode is supported from firmware version 4.0 and higher and is entered when GPIO9 (3.3V) is high at power up (same as Ad hoc mode).
 SoftAP mode is created with the follogwing settings: 
  
-**SSID:**       WiFly-EXZ-XX, where XXis the final two bytes of the devices MAC address   
+**SSID:**       WiFly-EZX-XX, where XXis the final two bytes of the devices MAC address   
 **Channel:**   1   
 **DHCP:**      Enabled   
 **IP address:** 1.2.3.4  
