@@ -14,3 +14,5 @@ A timer description usually has three parts:
 
 The two necessary timer blocks can be built on a very similar way. See picture below:
 ![](http://i.imgur.com/Klja302.jpg)
+
+Still open task: activating two timers (for example timer1 and timer2) in the same Arduino program
