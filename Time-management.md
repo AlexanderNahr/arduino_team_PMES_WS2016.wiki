@@ -13,4 +13,4 @@ A timer description usually has three parts:
 * attached interrupt routine(see TIMER BLOCK 3)
 
 The two necessary timer blocks can be built on a very similar way. See picture below:
-
+![](http://i.imgur.com/Klja302.jpg)
