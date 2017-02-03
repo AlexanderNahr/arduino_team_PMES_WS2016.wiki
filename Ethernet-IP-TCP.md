@@ -13,7 +13,7 @@ see here: **[TCP - Elektronik Kompendium](http://www.elektronik-kompendium.de/si
 
 ## Data frame
 
-Aufbau of a Ethernet / IP / TCP message (simplified and not complete):
+Aufbau of a Ethernet / IP / TCP message (simplified and not complete, righclick "open picture in new windows" to enlarge):
 ![](https://github.com/myhamidi/Pictures/blob/master/Eth-IP-TCP.png)
 
 
