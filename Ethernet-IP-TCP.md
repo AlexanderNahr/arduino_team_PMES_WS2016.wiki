@@ -17,7 +17,7 @@ Aufbau of a Ethernet / IP / TCP message (simplified and not complete):
 ![](https://github.com/myhamidi/Pictures/blob/master/Eth-IP-TCP.png)
 
 
-Snapshot of a Ethernet / IP / TCP message (with WireShark):
+Snapshot of a Ethernet / IP / TCP message (with WireShark) from PC to WiFly module:
 ![](https://github.com/myhamidi/Pictures/blob/master/WireShark%20Protocol%20Snapshot.png)
 
 PS: The information given here are simplified and not complete to get the basic understanding how the protocols work
