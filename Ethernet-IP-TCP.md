@@ -16,7 +16,7 @@ see here: **[TCP - Elektronik Kompendium](http://www.elektronik-kompendium.de/si
 Aufbau of a Ethernet / IP / TCP message (simplified and not complete, right click "open picture in new window" to enlarge):
 ![](https://github.com/myhamidi/Pictures/blob/master/Eth-IP-TCP.png)
 
-So the actual data (e.g. "*HELLO*") sent via TCP is trasmitted with additiononl information to make the TCP protocol work. The  data (e.g. "*HELLO*") and TCP protocol information is inside the IP protocol and 'seen' as IP data. The IP frame again is the data inside the Ethernet protocol frame.    
+The actual data (e.g. "*HELLO*") sent via TCP is trasmitted with additional information to make the TCP protocol work (and the lower level protocols). The  data (e.g. "*HELLO*") and TCP protocol information is inside the IP protocol and 'seen' as IP data. The IP frame again is the data inside the Ethernet protocol frame.    
 
 So in total a message received via TCP will start with:   
 1. Ethernet protocol bytes (MAC Destination, MAC Source, ...)   
