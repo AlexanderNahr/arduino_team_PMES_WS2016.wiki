@@ -17,9 +17,10 @@ Aufbau of a Ethernet / IP / TCP message (simplified and not complete, right clic
 ![](https://github.com/myhamidi/Pictures/blob/master/Eth-IP-TCP.png)
 
 So the actual data (e.g. "*HELLO*") sent via TCP is trasmitted with additiononl information to make the TCP protocol work. The  data (e.g. "*HELLO*") and TCP protocol information is inside the IP protocol and 'seen' as IP data. The IP frame again is the data inside the Ethernet protocol frame. SO in total a message received via TCP will start with:
-1. Ethernet protocol bytes (MAC Destination, MAC Source, ...)
-2. IP protocol bytes (IP Destination, IP source, ...). _From the Ethernet protocol perspective actual data starts from here_
-3. TCP protocol bytes (Port Destination, Port source, ..).
-4. The actual data ("*HELLO*") 
+1. Ethernet protocol bytes (MAC Destination, MAC Source, ...)   
+2. IP protocol bytes (IP Destination, IP source, ...). _From the Ethernet protocol perspective actual data starts from here_   
+3. TCP protocol bytes (Port Destination, Port source, ..).   
+4. The actual data ("*HELLO*")    
+
 Snapshot of a Ethernet / IP / TCP message (with WireShark) from PC to WiFly module:
 ![](https://github.com/myhamidi/Pictures/blob/master/WireShark%20Protocol%20Snapshot.png)
