@@ -51,3 +51,15 @@ We also need to convert the logic level voltage. The WiFly module (incl. the UAR
 ***
 ### Pin Assignment
 ![](https://github.com/myhamidi/Pictures/blob/master/Xbee%20Breakout%20Pinbelegung.png)
+
+### Standard Messages from Wifly Module
+When starting up the Wifly Module (as described above) and with working communication software on Arduino you should see the following message in the Arduino Serial Monitor (Ctrl+Shift+M):
+
+![](http://i.imgur.com/ybDJqyb.png)
+
+When the Android App is opened you'll see an *OPEN* message in the Serial Monitor in a NEW line and a *CLOS* when the App is closed in the SAME line (including the *).
+
+![](http://i.imgur.com/ldABzmw.png)
+
+With the first message that is send from Arduino to Wifly to App, the Wifly Module will append *Hello* IN FRONT of the message:
+![## ](http://i.imgur.com/KfvzSEm.jpg)
