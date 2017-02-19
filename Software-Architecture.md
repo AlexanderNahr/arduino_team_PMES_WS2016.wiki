@@ -13,6 +13,8 @@
 | Common | Enthaelt globale Variablen/Definitionen die keinem anderne Modul zugeordnet werden koennen. E.g. SUCCESS / FAILURE | common.h |
 
 #Modul Data Flow & Connections
+![](http://i.imgur.com/T7Vrb13.png)
+### old architecture (will clean up later - alex)
 ![](http://i.imgur.com/R4yI4s9.png)
 ![](https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/documentation/pictures/Software Architecture.png) --> link fails..
 
