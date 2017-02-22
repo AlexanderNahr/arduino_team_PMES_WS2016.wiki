@@ -6,12 +6,12 @@
 #Module
 | Modul | Beschreibung | Dateien |
 | ------------- | ------------- | ------------- |
-| Main Modul| Main processing/Auswertung der eingehenden und ausgehenden Nachrichten. Initiieren von Aktionen. | main.c |
-| Wifi Driver | Funktionen zum starten / stoppen des Wifi Netzwerkes / Access Points \n Bauen der Wifi Pakete | driver_wifi.c <br> driver_wifi.h |
-| Wifi Protokoll | Enthaelt unsere Protokoll Definitionen und Funktionen welche die Daten aus einem Wifi Paket in interne Buffer uebersetzen | driver_wifi_protocol.c <br> driver_wifi_protocol.h |
-| UART Driver | UART Konfiguration !!! Unsicher was die restlichen Funktionen angeht !!! |  |
-| ISR Driver | Interrupt Service Routine welche Wifi Pakete/UART Pakete empfaengt/sendet und timer zum Programm-Ablauf bereit stellt | driver_interrupts.c <br> driver_interrupts.h |
-| Common | Enthaelt globale Variablen/Definitionen die keinem anderne Modul zugeordnet werden koennen. E.g. SUCCESS / FAILURE | common.h |
+| Main Modul| Main processing/Auswertung der eingehenden und ausgehenden Nachrichten. Initiieren von Aktionen. | Main.ino |
+| Class WiFlyService | receive / send strings from / to wifly module, setup arduino software UART, configure WiflyModule, provide functions to access sent strings| WiFiService.cpp <br> WiFiService.h |
+| Class Parser | Interpret string received from Wifly module | Parser.cpp <br> Parser.h |
+| Class Auftragsverwaltung| Manage Orders received and send them to factory in time | Auftragsverwaltung.cpp <br> Auftragsverwaltung.h |
+| Module Timer | Setup timer, Issue timer interrupts, Set timer variables for main loop | driver_timer.c <br> driver_timer.h |
+| Module Common | Enthaelt globale Variablen/Definitionen die keinem anderne Modul zugeordnet werden koennen. E.g. SUCCESS / FAILURE | common.h |
 
 #Module Data Flow & Connections
 ![](http://i.imgur.com/R6eEMzn.png)
