@@ -12,9 +12,10 @@
 | ISR Driver | Interrupt Service Routine welche Wifi Pakete/UART Pakete empfaengt/sendet und timer zum Programm-Ablauf bereit stellt | driver_interrupts.c <br> driver_interrupts.h |
 | Common | Enthaelt globale Variablen/Definitionen die keinem anderne Modul zugeordnet werden koennen. E.g. SUCCESS / FAILURE | common.h |
 
-#Modul Data Flow & Connections
-![](http://i.imgur.com/T7Vrb13.png)
-### old architecture (will clean up later - alex)
-![](http://i.imgur.com/R4yI4s9.png)
-![](https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/documentation/pictures/Software Architecture.png) --> link fails..
+#Module Data Flow & Connections
+![](http://i.imgur.com/R6eEMzn.png)
+[Architecture Version Feb 19, 2017](http://i.imgur.com/T7Vrb13.png)
+
+[Architecture Version Jan 9, 2017](http://i.imgur.com/R4yI4s9.png)
+
 
