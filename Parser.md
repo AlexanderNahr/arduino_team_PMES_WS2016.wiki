@@ -4,7 +4,7 @@ The parser has two from outside accessible functions:
 *  **int RunParser(String ReceivedString,int Orders, int RemainingTime);**
    This functions returns an integer value, which can be used to control the main state machine. 
    
-  ![](http://imgur.com/a/9zYvo)
+  ![](http://imgur.com/0NzZ3pd)
 
    ReceivedString = the  output of the Wifiservice. 
    Orders = actual number of registered orders in the system. Should be a global variable. Not implemented yet (Orders=0).
