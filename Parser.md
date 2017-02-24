@@ -1,4 +1,5 @@
 [24.02.2017 Izabella Sandor]
+
 The parser has two from outside accessible functions:
 *  **int RunParser(String ReceivedString,int Orders, int RemainingTime);**
    This functions returns an integer value, which can be used to control the main state machine. 
