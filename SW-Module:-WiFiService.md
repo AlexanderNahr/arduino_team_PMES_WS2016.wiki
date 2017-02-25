@@ -12,5 +12,5 @@
 **`void Debug_ShowAll()`** Run in void setup() or in void loop(). Shows all internals of the WiFiService Class for test and debugging purposes
 
 ## WiFi States   
-
+![](https://github.com/myhamidi/Pictures/blob/master/WiFiService%20Modes%20V02.png)
   
