@@ -13,4 +13,10 @@
 
 ## WiFi States   
 ![](https://github.com/myhamidi/Pictures/blob/master/WiFiService%20Modes%20V02.png)
+
+## WiFi Service Debugging
+The class has two mechanisms implemented for fault detection and debugging:
+* `DEBUG_MODE `: In the .cpp file in line 14 the Debug Mode function is active. It continously prints out in which mode/state the WiFiService class is in the current loop of the main .ino. This function can be deactivated by setting line 14 to a comment.   
+
+* `void Debug_ShowAll()`: A public member of the WiFi Service class. It provides most of its internal information to the SerialMonitor.
   
