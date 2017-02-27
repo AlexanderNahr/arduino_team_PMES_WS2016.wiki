@@ -22,6 +22,7 @@ SoftAP mode is created with the follogwing settings:
 **IP address:** 1.2.3.4  
 **Netmask:**   255.255.0.0   
 **Gateway:** 1.2.3.4
+**Port**: 2000
 
 **Circuit for Ad hoc / SoftAP mode:**
 
