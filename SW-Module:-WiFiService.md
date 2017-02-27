@@ -21,5 +21,5 @@ The class has two mechanisms implemented for fault detection and debugging:
 * `void Debug_ShowAll()`: A public member of the WiFi Service class. It provides most of its internal information to the SerialMonitor.
 
 ## Known Bugs
-* In state 'String Complete' and in state 'Prepare for next String', the Serial Input is not checked for incoming events. The WiFiclass stays in both states for 1 loop. This might result in a system behaviour, when two strings are sent within a short time (<1s), the second string might be missed.
+none
   
