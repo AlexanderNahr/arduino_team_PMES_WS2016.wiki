@@ -18,7 +18,7 @@ relates only to orders! (example:if broadcasting is received periodically from t
 
 **Constants in this development version vs. constants in the final version:**
 
-Processing time for one order: NOW 30 (seconds)<-> FINAL 360 (seconds)
+Processing time for one order: NOW 30 (seconds)<-> FINAL 180 (seconds)
 
 Activity timeout: NOW 10 (seconds) <-> FINAL not decided yet, proposal: 120 (seconds)
 
