@@ -36,7 +36,7 @@ Parameter2: Bestellstring
 ### Arduino -> App
 Antwort des Arduino auf eine erfolgreiche Bestellnachricht. Wird die Bestellung nicht erkannt, so wird eine Errornachricht an den Client versendet.
 
-**[ORDER_RS%Para1%Para2%Para3]**
+**[ORDER_RS%Para1%Para2%Para3]\n**
 
 Parameter1: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER, ORDER_WRONG]
 
@@ -61,7 +61,7 @@ Soll einer App ermöglichen alle verfügbaren (freien) Fabriken im Umkreis zu id
 
 ### Arduino -> App **Nicht implementiert**
 
-**[BROADCAST_RS%Para1]**
+**[BROADCAST_RS%Para1]\n**
 
 Parameter1: "NameOfSmartFactory"
 
@@ -70,7 +70,7 @@ Parameter1: "NameOfSmartFactory"
 Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory mit der Errornachricht.
 Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die SmartFactory die Verbindung.
 
-**[ERROR%Para1%Para2%]**
+**[ERROR%Para1%Para2%]\n**
 
 Parameter1: Offene Bestellungen im System
 
