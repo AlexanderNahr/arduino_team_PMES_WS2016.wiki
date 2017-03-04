@@ -1,4 +1,4 @@
-# Protokollnachrichten
+# Protokolldefinition
 
 ## Anmeldung
 ### App -> Arduino
@@ -76,3 +76,15 @@ Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die Sma
 Parameter1: Offene Bestellungen im System
 
 Parameter2: Restzeit [s] um offene Bestellungen abzuarbeiten.
+
+# Status Erläuterung
+
+**SUCCSESSFUL** 
+Die eingehende Nachricht wurde korrekt interpretiert. Die Bestellung oder der Login wurde umgesetzt.
+
+**PW_WRONG**
+Die eingehende Nachricht wurde korrekt interpretiert. Das Passwort ist nicht korrekt und die Bestellung oder der
+Loginversuch schlägt fehl. Der interne Fehlerzähler der Fabrik wird erhöhr und trennt den Client bei zu vielen Fehlversuchen.
+
+**EXT_ORDER**
+Die SmartFactory ist momentan mit der Abarbeitung von alten Aufträgen beschäftigt. Eine Anmeldung ist mit dieser Antwort erfolgreich verlaufen. Es ist in diesem Zustand nicht möglich eine Bestellung zu tätigen.
