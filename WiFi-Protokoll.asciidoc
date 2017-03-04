@@ -8,6 +8,7 @@ Die Nachricht wird zyklisch gesendet um zu bemerken wann ein Client vom System g
 [SIGN_IN%Para1]
 
 Zykluszeit: < 10s oder Logout
+
 Parameter1: Passwort (default: ilias2017)
 
 ### Arduino -> App
@@ -50,17 +51,18 @@ Sofortiger Logout eines Clients aus der SmartFactory.<n>
 [SIGN_OUT]
 ### Arduino -> App
 **No Response - CLOSE CONNECTION**
+
 ## Fabriksuche
 ### App -> Arduino
 ### Arduino -> App
 **Nicht implementiert**
+
 ## Error
 ### Arduino -> App
 Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory mit der Errornachricht.
 Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die SmartFactory die Verbindung.
 
 [ERROR%Para2%Para3%]
-
 
 Parameter1: Status [ERROR]
 
