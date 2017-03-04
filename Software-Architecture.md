@@ -19,4 +19,5 @@
 
 [Architecture Version Jan 9, 2017](http://i.imgur.com/R4yI4s9.png)
 
-
+## SW Ablaufdiagramm
+![](https://github.com/myhamidi/Pictures/blob/master/SW%20Ablaufdiagramm.png)
