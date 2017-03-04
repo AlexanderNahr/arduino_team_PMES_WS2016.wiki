@@ -17,7 +17,9 @@ Bei einem nicht Erkennbaren String wird ein Fehler zurückgeschickt.
 "[SIGN_IN_RS%Para1%Para2%Para3]\n"
 
 Parameter1: Offene Bestellungen im System
+
 Parameter2: Restzeit [s] um offene Bestellungen abzuarbeiten
+
 Parameter3: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER]
 
 ## Bestellung
@@ -27,6 +29,7 @@ Ein eingeloggter Client setzt über diese Nachricht eine Bestellung an die Smart
 [ORDER%para1%para2]
 
 Parameter1: Passwort (default: ilias2017)
+
 Parameter1: Bestellstring
 
 ### Arduino -> App
@@ -35,13 +38,15 @@ Antwort des Arduino auf eine erfolgreiche Bestellnachricht. Wird die Bestellung 
 [ORDER_RS%Para1%Para2%Para3]
 
 Parameter1: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER, ORDER_WRONG]
+
 Parameter2: Offene Bestellungen im System
+
 Parameter3: Restzeit [s] um offene Bestellungen abzuarbeiten.
 
 [ORDER_RS%SUCCESSFUL%3%923]
 ## Abmeldung
 ### App -> Arduino
-Sofortiger Logout eines Clients aus der SmartFactory.
+Sofortiger Logout eines Clients aus der SmartFactory.<n>
 [SIGN_OUT]
 ### Arduino -> App
 **No Response - CLOSE CONNECTION**
@@ -54,7 +59,11 @@ Sofortiger Logout eines Clients aus der SmartFactory.
 Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory mit der Errornachricht.
 Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die SmartFactory die Verbindung.
 
-[Para1%Para2%Para3%ERROR]
+[ERROR%Para2%Para3%]
 
 
+Parameter1: Status [ERROR]
 
+Parameter2: Offene Bestellungen im System
+
+Parameter3: Restzeit [s] um offene Bestellungen abzuarbeiten.
