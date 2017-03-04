@@ -16,7 +16,7 @@ Zykluszeit: < 5s oder Logout
 ***
 Mit dieser Nachricht quitiert das Arduinosystem erfogreiche Anmeldung eines Apps im System.
 Bei einem nicht Erkennbaren String wird ein Fehler zurückgeschickt.
-`"[SIGN_IN_RS%Para1%Para2%Para3]\n"`
+"[SIGN_IN_RS%Para1%Para2%Para3]\n"
 
 Sender: Arduino
 Empfänger App
@@ -38,12 +38,38 @@ Parameter1: Passwort (default: ilias2017)
 Parameter1: Bestellstring
 
 [ORDER%ilias2017%para2]
+***
+Antwort des Arduino auf eine erfolgreiche Bestellnachricht. Wird die Bestellung nicht erkannt, so wird eine Errornachricht an den Client versendet.
+
+[ORDER_RS%Para1%Para2%Para3]
+
+Sender: Arduino
+Empfänger: App
+Parameter1: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER, ORDER_WRONG]
+Parameter2: Offene Bestellungen im System
+Parameter3: Restzeit [s] um offene Bestellungen abzuarbeiten.
+
+[ORDER_RS%SUCCESSFUL%3%923]
+***
+## Abmeldung
+Sofortiger Logout eines Clients aus der SmartFactory.
+
+[SIGN_OUT]
+
+Sender: App
+Empfänger Arduino
+
+## Fabriksuche
+[Para%1%20%ERROR]
 
 
+## Error
+Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory mit der Errornachricht.
 
+[Para1%Para2%Para3%ERROR]
 
-
-
+Sender: Arduino
+Empfänger App
 
 
 
