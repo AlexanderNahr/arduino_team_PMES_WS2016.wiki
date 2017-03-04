@@ -1,25 +1,23 @@
 # Protokollnachrichten
 
 ## Anmeldung
+### App -> Arduino
 Mit dieser Nachricht identifiziert das Arduino eine verbundene App. 
 Die Nachricht wird zyklisch gesendet um zu bemerken wann ein Client vom System getrennt wurde.
 Default passwort ist ___ilias2017___.
 
 [SIGN_IN%Para1]
 
-Sender: App
-Empfänger Arduino
 Parameter1: Passwort (default: ilias2017)
 Zykluszeit: < 5s oder Logout
 
 [SIGN_IN%ilias2017]
 
+### Arduino -> App
 Mit dieser Nachricht quitiert das Arduinosystem erfogreiche Anmeldung eines Apps im System.
 Bei einem nicht Erkennbaren String wird ein Fehler zurückgeschickt.
 "[SIGN_IN_RS%Para1%Para2%Para3]\n"
 
-Sender: Arduino
-Empfänger App
 Parameter1: Offene Bestellungen im System
 Parameter2: Restzeit [s] um offene Bestellungen abzuarbeiten.
 Parameter3: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER]
