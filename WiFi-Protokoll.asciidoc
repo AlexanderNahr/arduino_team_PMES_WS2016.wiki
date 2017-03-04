@@ -5,11 +5,26 @@
 zu Strings zusammengebaut. Um den Anfang um den Anfang und das Ende eine Botschaft zu identifizieren, sind wir auf verbindliche Terminierungszeichen angewiesen. Diese unterscheiden sich je nach Nachrichtenrichtung (to APP oder from App).
  
 ### App -> Arduino
-*Startzeichen:* "["
 
+*Startzeichen:* "[" = 0x91
 
+Eine eingehende Botschaft wird ab diesem Zeichen verarbeitet.
+
+*Endzeichen:* "]" = 0x93
+
+Eine Eingehende Botschaft wird bis zu diesem Zeichen verarbeitet.
+
+### Arduino -> App 
+
+*Endzeichen:* "]\n" = 0x93, 0x10
+
+Zusätzlich zum Terminierungszeichen des Arduinosystem, wird für das Android App noch ein Line Feed an die Botschaft angehängt.
 
 ## Trennzeichen
+
+*Endzeichen:* "%" = 0x25
+
+Da mehrere Information in ein und der selben Botschaft übertragen werden, werden Trennzeichen zur Separierung der Informationen benutzt.
 
 # Protokolldefinition
 
