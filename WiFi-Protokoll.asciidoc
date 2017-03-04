@@ -32,7 +32,7 @@ Ein eingeloggter Client setzt über diese Nachricht eine Bestellung an die Smart
 
 Parameter1: Passwort (default: ilias2017)
 
-Parameter2: Bestellstring
+Parameter2: https://projects.informatik.uni-freiburg.de/projects/app-team/wiki[Bestellstring]
 
 ### Arduino -> App
 Antwort des Arduino auf eine erfolgreiche Bestellnachricht. Wird die Bestellung nicht erkannt, so wird eine Errornachricht an den Client versendet.
@@ -95,6 +95,4 @@ Die SmartFactory ist momentan mit der Abarbeitung von alten Aufträgen beschäft
 **ORDER_WRONG**
 
 Eine Bestellung war syntaktisch nicht korrekt oder unplausibel.
-
-# Bestellstring
 
