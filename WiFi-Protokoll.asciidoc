@@ -1,3 +1,16 @@
+# Allgemeine Informationen
+
+## Terminierungszeichen
+Über UART sind wir lediglich in der Lage einzelne Zeichen zu empfangen. Die Zeichen werden dann durch die Firmware
+zu Strings zusammengebaut. Um den Anfang um den Anfang und das Ende eine Botschaft zu identifizieren, sind wir auf verbindliche Terminierungszeichen angewiesen. Diese unterscheiden sich je nach Nachrichtenrichtung (to APP oder from App).
+ 
+### App -> Arduino
+*Startzeichen:* "["
+
+
+
+## Trennzeichen
+
 # Protokolldefinition
 
 ## Anmeldung
