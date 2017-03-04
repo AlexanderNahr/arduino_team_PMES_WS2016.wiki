@@ -3,7 +3,8 @@
 ## Anmeldung
 ### App -> Arduino
 Mit dieser Nachricht identifiziert das Arduino eine verbundene App. 
-Die Nachricht wird zyklisch gesendet um zu bemerken wann ein Client vom System getrennt wurde.
+Die Nachricht wird zyklisch vom App gesendet um zu bemerken, dass sich ein Client widererwarten 
+vom System trennt.
 
 **[SIGN_IN%Para1]**
 
