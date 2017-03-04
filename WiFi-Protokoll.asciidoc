@@ -10,7 +10,7 @@ https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/wiki/WiFi-Protokoll#ap
 
 *Botschaften Arduino*
 
-https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/wiki/WiFi-Protokoll#app--arduino-3[SIGN_IN_RS]
+https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/wiki/WiFi-Protokoll#app--arduino-3[SIGN_IN_RS / ERROR]
 
 https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/wiki/WiFi-Protokoll#app--arduino-3[ORDER_RS]
 
