@@ -16,8 +16,6 @@ https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/wiki/WiFi-Protokoll#ap
 
 https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/wiki/WiFi-Protokoll#arduino--app-nicht-implementiert[BROADCAST_RS]
 
-https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/wiki/WiFi-Protokoll#error[ERROR]
-
 # Allgemeine Informationen
 
 ## Terminierungszeichen
@@ -62,7 +60,8 @@ Parameter1: Passwort (default: ilias2017)
 
 ### Arduino -> App
 Mit dieser Nachricht quitiert das Arduinosystem erfogreiche Anmeldung eines Apps im System.
-Bei einem nicht Erkennbaren String wird ein Fehler zurückgeschickt.
+Bei einem nicht Erkennbaren String wird ein Fehler zurückgeschickt. Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory generell mit SIGN_IN_RS und dem Status ERROR.
+Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die SmartFactory die Verbindung.
 
 Botschaft: **[SIGN_IN_RS%Para1%Para2%Para3]\n**
 
@@ -70,7 +69,7 @@ Parameter1: Offene Bestellungen im System
 
 Parameter2: Restzeit [s] um offene Bestellungen abzuarbeiten
 
-Parameter3: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER]
+Parameter3: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER, ERROR]
 
 ## Bestellung
 ### App -> Arduino
@@ -113,17 +112,6 @@ Botschaft: **[BROADCAST]**
 Botschaft: **[BROADCAST_RS%Para1]\n**
 
 Parameter1: "NameOfSmartFactory"
-
-## Error
-### Arduino -> App
-Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory mit der Errornachricht.
-Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die SmartFactory die Verbindung.
-
-Botschaft: **[ERROR%Para1%Para2%]\n**
-
-Parameter1: Offene Bestellungen im System
-
-Parameter2: Restzeit [s] um offene Bestellungen abzuarbeiten.
 
 # Status Erläuterung
 
