@@ -1,1 +1,0 @@
-[Wiki-APP-Team](https://projects.informatik.uni-freiburg.de/projects/app-team/wiki)
