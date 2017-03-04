@@ -59,17 +59,19 @@ Sofortiger Logout eines Clients aus der SmartFactory.
 Sender: App
 Empfänger Arduino
 
+***
 ## Fabriksuche
 [Para%1%20%ERROR]
 
-
+***
 ## Error
 Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory mit der Errornachricht.
+Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die SmartFactory die Verbindung.
 
 [Para1%Para2%Para3%ERROR]
 
 Sender: Arduino
-Empfänger App
-
+Empfänger: App
+***
 
 
