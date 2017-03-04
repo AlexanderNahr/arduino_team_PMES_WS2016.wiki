@@ -6,7 +6,7 @@ Mit dieser Nachricht identifiziert das Arduino eine verbundene App.
 Die Nachricht wird zyklisch vom App gesendet um zu bemerken, dass sich ein Client widererwarten 
 vom System trennt.
 
-**[SIGN_IN%Para1]**
+Botschaft: **[SIGN_IN%Para1]**
 
 Zykluszeit: < 10s oder Logout
 
@@ -16,7 +16,7 @@ Parameter1: Passwort (default: ilias2017)
 Mit dieser Nachricht quitiert das Arduinosystem erfogreiche Anmeldung eines Apps im System.
 Bei einem nicht Erkennbaren String wird ein Fehler zurückgeschickt.
 
-**"[SIGN_IN_RS%Para1%Para2%Para3]\n"**
+Botschaft: **[SIGN_IN_RS%Para1%Para2%Para3]\n**
 
 Parameter1: Offene Bestellungen im System
 
@@ -28,7 +28,7 @@ Parameter3: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER]
 ### App -> Arduino
 Ein eingeloggter Client setzt über diese Nachricht eine Bestellung an die SmartFactroy ab.
 
-**[ORDER%para1%para2]**
+Botschaft: **[ORDER%para1%para2]**
 
 Parameter1: Passwort (default: ilias2017)
 
@@ -37,7 +37,7 @@ Parameter2: https://projects.informatik.uni-freiburg.de/projects/app-team/wiki[B
 ### Arduino -> App
 Antwort des Arduino auf eine erfolgreiche Bestellnachricht. Wird die Bestellung nicht erkannt, so wird eine Errornachricht an den Client versendet.
 
-**[ORDER_RS%Para1%Para2%Para3]\n**
+Botschaft: **[ORDER_RS%Para1%Para2%Para3]\n**
 
 Parameter1: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER, ORDER_WRONG]
 
@@ -49,7 +49,7 @@ Parameter3: Restzeit [s] um offene Bestellungen abzuarbeiten.
 ### App -> Arduino
 Sofortiger Logout eines Clients aus der SmartFactory.
 
-**[SIGN_OUT]**
+Botschaft: **[SIGN_OUT]**
 
 ### Arduino -> App
 **No Response - CLOSE CONNECTION**
@@ -58,11 +58,11 @@ Sofortiger Logout eines Clients aus der SmartFactory.
 ### App -> Arduino
 Soll einer App ermöglichen alle verfügbaren (freien) Fabriken im Umkreis zu identifizieren.
 
-**[BROADCAST]**
+Botschaft: **[BROADCAST]**
 
 ### Arduino -> App **Nicht implementiert**
 
-**[BROADCAST_RS%Para1]\n**
+Botschaft: **[BROADCAST_RS%Para1]\n**
 
 Parameter1: "NameOfSmartFactory"
 
@@ -71,7 +71,7 @@ Parameter1: "NameOfSmartFactory"
 Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory mit der Errornachricht.
 Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die SmartFactory die Verbindung.
 
-**[ERROR%Para1%Para2%]\n**
+Botschaft: **[ERROR%Para1%Para2%]\n**
 
 Parameter1: Offene Bestellungen im System
 
