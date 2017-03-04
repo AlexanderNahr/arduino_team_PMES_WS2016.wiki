@@ -43,20 +43,18 @@ Parameter3: Restzeit [s] um offene Bestellungen abzuarbeiten.
 ### App -> Arduino
 Sofortiger Logout eines Clients aus der SmartFactory.
 [SIGN_OUT]
-
 ### Arduino -> App
-No Response
-
+**No Response - CLOSE CONNECTION**
 ## Fabriksuche
-**Nicht implementiert.**
+### App -> Arduino
+### Arduino -> App
+**Nicht implementiert**
 ## Error
+### Arduino -> App
 Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory mit der Errornachricht.
 Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die SmartFactory die Verbindung.
 
 [Para1%Para2%Para3%ERROR]
 
-Sender: Arduino
-Empfänger: App
-***
 
 
