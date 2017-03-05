@@ -82,11 +82,11 @@ Parameter1: Passwort (default: ilias2017)
 Parameter2: https://projects.informatik.uni-freiburg.de/projects/app-team/wiki[Bestellstring]
 
 ### Arduino -> App
-Antwort des Arduino auf eine erfolgreiche Bestellnachricht. Wird die Bestellung nicht erkannt, so wird eine Errornachricht an den Client versendet.
+Antwort des Arduino auf eine erfolgreiche Bestellnachricht. sind ist die Obergrenze an Bestellungen im System erreicht, antwortet die SmartFactory mit dem Status Error.
 
 Botschaft: **[ORDER_RS%Para1%Para2%Para3]\n**
 
-Parameter1: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER, ORDER_WRONG]
+Parameter1: Status [SUCCSESSFUL, PW_WRONG, EXT_ORDER, ORDER_WRONG, ERROR]
 
 Parameter2: Offene Bestellungen im System
 
