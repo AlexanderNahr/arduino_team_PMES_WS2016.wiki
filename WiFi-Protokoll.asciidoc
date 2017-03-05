@@ -59,8 +59,10 @@ Zykluszeit: < 10s oder Logout
 Parameter1: Passwort (default: ilias2017)
 
 ### Arduino -> App
-Mit dieser Nachricht quitiert das Arduinosystem erfogreiche Anmeldung eines Apps im System.
-Bei einem nicht Erkennbaren String wird ein Fehler zurückgeschickt. Kann ein empfangener String des Clients nicht identifiziert werden, antwortet die SmartFactory generell mit SIGN_IN_RS und dem Status ERROR.
+Mit dieser Nachricht quitiert das Arduinosystem erfogreiche Anmeldung eines Apps im System. Die Nachricht wird zyklisch vom App gesendet um fortlaufend zu signalisieren, dass man noch mit der Factory in Verbindung steht.
+
+Ausserdem werden über diese Botschaft nicht identifizierbare Botschaften mit dem Status ERROR an das App übermittelt.
+Jeder nicht identifizierbare String liefert eine Error Nachricht über diese Botschaft.
 Sobald ein Client zu viele unidentifizierbare Botschaften sendet, trennt die SmartFactory die Verbindung.
 
 Botschaft: **[SIGN_IN_RS%Para1%Para2%Para3]\n**
