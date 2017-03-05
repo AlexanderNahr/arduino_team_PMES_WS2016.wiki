@@ -18,6 +18,8 @@ https://github.com/AlexanderNahr/arduino_team_PMES_WS2016/wiki/WiFi-Protokoll#fa
 
 # Allgemeine Informationen
 
+https://drive.google.com/drive/folders/0B1O83trAYA2uY2xNaUZUUXVIcW8[Protokolldokument]
+
 ## Terminierungszeichen
 Über UART sind wir lediglich in der Lage einzelne Zeichen zu empfangen. Die Zeichen werden dann durch die Firmware
 zu Strings zusammengebaut. Um den Anfang um den Anfang und das Ende eine Botschaft zu identifizieren, sind wir auf verbindliche Terminierungszeichen angewiesen. Diese unterscheiden sich je nach Nachrichtenrichtung (to APP oder from App).
