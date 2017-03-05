@@ -54,7 +54,7 @@ vom System trennt.
 
 Botschaft: **[SIGN_IN%Para1]**
 
-Zykluszeit: < 10s oder Logout
+Zykluszeit: 5s ( > 10s == Logout! )
 
 Parameter1: Passwort (default: ilias2017)
 
