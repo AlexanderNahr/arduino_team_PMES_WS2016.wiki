@@ -3,6 +3,11 @@
 
 **`void Run(bool)`** Run in void loop() with parameter _true_. Starts the WiFiService routine. More Details in Section WiFi States.
 
+**`void Send(String str)`** Run in void loop(). Sends the String _str_ to the SWSerial Interface on Pins 10,11
+
+**`void SendtoExternal(String str)`** Run in void loop(). Sends the String _str_ to the SWSerial Interface on Pins 8,9
+
+
 **`bool String_Is_Complete()`** Run in void loop(). If a string was received then this Function returns true.  
 
 **`String Read()`** Run in void loop(). Returns the last string recieved and sets the internal WiFi String Buffer one step back
