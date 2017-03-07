@@ -3,6 +3,8 @@ Wir sollten auch die Ergebisse des Mappings besorgen und mal einen Vergleich ans
 * Kommunikationskanäle Was alles hatten wir alles. Welchen Zweck erfüllten die unterschiedlichen Kanäle.
 * Technische Herausforderungen des Projekts (Speicherprobleme, Protokolldefinition, mehrere Clients...)
 * Offizielles Ergebniss unseres Projekts. Code, Wiki, GoogleDrive und natürlich das Produkt selbst
+* Zahlen Daten Fakten: Issues, Zeitaufwand, Messages, Emails, Sprint/ProduktBacklog, evtl. Statistiken mit Issues/Sprint oder Zeitaufwand/Sprint und Tendenzen über den Prüjektverlauf.
+* Erklärung und evtl kurzer Einblick unserer Zentralen Tools (GiTHub, + ZenHub und Slack). Schaubild mit den Verbindungen der Kommunikationskanäle wäre sicher dazu super geeignet.
 * PROBLEM: Protokolldefinition zu früh im Projektverlauf. Notwendiges KnowHow für die Beurteilung vieler technischer Fragen war noch nicht vorhanden.
 * SCRUM: Probleme in unserem Team in Zusammenhang mit dem SCRUM-Prozess und evtl. Lösungen die wir dafür gefunden haben.
 * SCRUM: Laut Prozess erfolt ein Informationsaustausch der Teams lediglich über die ProductOwner? Macht das Sinn? Gerade in technischen Themen erschien es mir oft Sinnvoller wenn Sich die Teams austauschen oder zumindest.
