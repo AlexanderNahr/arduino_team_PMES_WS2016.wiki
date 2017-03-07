@@ -12,6 +12,7 @@ Wir sollten auch die Ergebisse des Mappings besorgen und mal einen Vergleich ans
 * SCRUM: Problem mit parallel arbeitenden und Räumlich verteilten Teams ganz ohne osmotische Kommunikation.
 * Kursreflektion: Wäre ein anderes Modell besser gewesen ? Begründung...
 * Kursreflektion: Ist SCRUM eine Option für unser berufliches Umfeld? Ja/Nein Warum?
+* Kursreflektion: Neue Tools was kann man mitnehmen ins berufliche Umfeld..?
 * Ist SCRUM dafür ausgelegt, das man nicht zu 100% an einem Sprint arbeitet, sonden nur einen Bruchteil seiner Arbeitszeit für die Arbeit am Sprint zur Verfügung hat? (In unserem Fall: andere Kurse, Fulltime-Job, Privatleben). Ist SCRUM geeignet für Projekte die sehr "zerstückelt" bewältigt werden? Wie hat es bei uns geklappt?
 * Gegenüberstellung: Anfänglicher SCRUM-Prozess versus heutiger SCRUM-Prozess. Was haben wir verändert.
 Warum haben wir dinge Geändert und was hat es bewirkt? (Summe der Retroperspektiven aber solche dinge wie Teamentwicklung...)
