@@ -17,14 +17,3 @@ Wir sollten auch die Ergebisse des Mappings besorgen und mal einen Vergleich ans
 * Gegenüberstellung: Anfänglicher SCRUM-Prozess versus heutiger SCRUM-Prozess. Was haben wir verändert.
 Warum haben wir dinge Geändert und was hat es bewirkt? (Summe der Retroperspektiven aber solche dinge wie Teamentwicklung...)
 * Prozess FMEA / Produkt FMEA
-
-### Fragestellungen an die TEAM-APP:
-* Was haben Sie Ihnhaltlich gemacht (Warum hat die App die FUnktionXY)
-
-* Welche Tools wurden eingesetzt (Sowohl Kommunikation als auch Entwicklungswerkzeuge). Waswar gut/schlecht an den Tools
-
-* Wieviele Sprints wurden durchgeführt
-
-* Was hat geklappt und was nicht? Ja/Nein Warum?
-
-* Reflektion: SCRUM eine Option ihr berufliches Umfeld?  
