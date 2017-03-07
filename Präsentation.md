@@ -15,6 +15,7 @@ Wir sollten auch die Ergebisse des Mappings besorgen und mal einen Vergleich ans
 * Ist SCRUM dafür ausgelegt, das man nicht zu 100% an einem Sprint arbeitet, sonden nur einen Bruchteil seiner Arbeitszeit für die Arbeit am Sprint zur Verfügung hat? (In unserem Fall: andere Kurse, Fulltime-Job, Privatleben). Ist SCRUM geeignet für Projekte die sehr "zerstückelt" bewältigt werden? Wie hat es bei uns geklappt?
 * Gegenüberstellung: Anfänglicher SCRUM-Prozess versus heutiger SCRUM-Prozess. Was haben wir verändert.
 Warum haben wir dinge Geändert und was hat es bewirkt? (Summe der Retroperspektiven aber solche dinge wie Teamentwicklung...)
+* Prozess FMEA / Produkt FMEA
 
 ### Fragestellungen an die TEAM-APP:
 * Was haben Sie Ihnhaltlich gemacht (Warum hat die App die FUnktionXY)
