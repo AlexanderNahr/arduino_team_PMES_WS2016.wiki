@@ -8,6 +8,7 @@ Arduino UNO board is **2k bytes SRAM** (dynamic memory) for variables and run ti
 
 Since our code heavily uses 'pass by value' instead of 'pass by reference' this cause re-allocation of memory every time we 'return' a string.
 
-**Many useful tips for memory optimization can be found here:**
-[Optimizing SRAM] (https://learn.adafruit.com/memories-of-an-arduino/optimizing-sram)
+### **Many useful tips for memory optimization can be found here:** [Optimizing SRAM] (https://learn.adafruit.com/memories-of-an-arduino/optimizing-sram)
+
+
 
