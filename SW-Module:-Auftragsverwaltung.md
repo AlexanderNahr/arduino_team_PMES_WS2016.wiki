@@ -12,7 +12,7 @@ variables
 
 * **bool NewClientDetected**(bool& LastClientSignedOut)
 
-function to be called in the state machine, if the state CLIENT_CONNECT is detected; the returned boolean parameter helps to decide, if the sign_in message received from the app really means a new client or is it simply the frequently sent sign_in message of the app (with the meaning: I am still here)
+Function to be called in the state machine, if the state CLIENT_CONNECT is detected; the returned boolean parameter helps to decide, if the sign_in message received from the app really means a new client or is it simply the frequently sent sign_in message of the app (with the meaning: I am still here)
 
 
 The LastClientSignedOut parameter tracks the logout activities of the client. If there is no client connect, this boolean variable is true, otherwise it is false.
