@@ -6,8 +6,9 @@ Timers are not making part of the void loop. They are only activated there. They
 
 In this module the SimpleTimer.h header file was used, which offers some predefined timer control functions. 
  
-A timer description usually has three parts:
-* initialize (see TIMER BLOCK 0)
-* start/stop/resume (see TIMER BLOCK 1 and 2)
-* attached interrupt routine(see TIMER BLOCK 3)
+A timer description has three parts:
+* initialize 
+* start/stop/resume 
+* attached interrupt routine
 
+The timer is integrated in two modules: the _"Auftragsverwaltung"_ and the _main_ have access to the timer. The _Parser and the _WifiService do not have any interraction with it. 
