@@ -12,3 +12,14 @@ A timer description has three parts:
 * attached interrupt routine
 
 The timer is integrated in two modules: the _"Auftragsverwaltung"_ and the _main_ have access to the timer. The _Parser_ and the _WifiService_ do not have any interraction with it. 
+
+Global functions of the timer module:
+* **void timerRuntime()**
+    It is the procedure, where the timer will be activated/inactivated. The remaining time to process all registered orders is also updated in this module. 
+*** bool setupTimer()**
+
+    This function contains the main settings of the timer (cycle time, interrupt routine function declaration). It responds with true, if the setup was successful.
+
+
+  
+
