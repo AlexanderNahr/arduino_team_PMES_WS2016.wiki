@@ -6,20 +6,21 @@ Description:
 * the total registered orders, as well as the remaining time to process all orders, are tracked and are available as global
 variables 
 * session management is included (no orders from new client, until factory is busy)
-* inactivity time of a client is measured and after timeout the client is deconnected (pending!); this inactivity management 
-relates only to orders! (example:if broadcasting is received periodically from the client, but no order is coming, client will be deconnected)
 
-**Other information:**
-* the module was tested with the Hercules tcp-client
 
 **Public functions:**
-* **void NewClientDetected**(); function to be called in the state machine, if the state CLIENT_CONNECT is detected
-* **String NewOrderRegistered(int Orders, int Time);**; function to be called in the state machine, if the state ORDER_SUCCESSFUL is detected; the returned string can be forwarded directly to the App
 
-**Constants in this development version vs. constants in the final version:**
+ **bool NewClientDetected**(bool& LastClientSignedOut)**
+function to be called in the state machine, if the state CLIENT_CONNECT is detected; the returned boolean parameter helps to decide, if the sign_in message received from the app really means a new client or is it simply the frequently sent sign_in message of the app (with the meaning: I am still here)
+
+
+The LastClientSignedOut parameter tracks the logout activities of the client. If there is no client connect, this boolean variable is true, otherwise it is false.
+* **String NewOrderRegistered(String& StringFromParser, int& Orders, int& Time);**
+function to be called in the state machine, if the state ORDER_SUCCESSFUL is detected; the returned string can be forwarded directly to the App
+The input variable StringFromParser is simply the copied string received as answer from the parser. 
+
+**Constants in the development version vs. constants in the final version:**
 
 Processing time for one order: NOW 30 (seconds)<-> FINAL 180 (seconds)
-
-Activity timeout: NOW 10 (seconds) <-> FINAL not decided yet, proposal: 120 (seconds)
 
 Max allowed orders from one client: NOW 5 <-> FINAL 20
