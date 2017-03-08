@@ -15,8 +15,10 @@ The timer is integrated in two modules: the _"Auftragsverwaltung"_ and the _main
 
 Global functions of the timer module:
 * **void timerRuntime()**
-    It is the procedure, where the timer will be activated/inactivated. The remaining time to process all registered orders is also updated in this module. 
-*** bool setupTimer()**
+    
+    It is the procedure, where the timer will be activated/inactivated. The remaining time to process all registered orders is also updated (computed) in this procedure.
+
+*  ** bool setupTimer()**
 
     This function contains the main settings of the timer (cycle time, interrupt routine function declaration). It responds with true, if the setup was successful.
 
