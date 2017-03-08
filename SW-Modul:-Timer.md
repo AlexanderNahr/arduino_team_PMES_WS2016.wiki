@@ -11,4 +11,4 @@ A timer description has three parts:
 * start/stop/resume 
 * attached interrupt routine
 
-The timer is integrated in two modules: the _"Auftragsverwaltung"_ and the _main_ have access to the timer. The _Parser and the _WifiService do not have any interraction with it. 
+The timer is integrated in two modules: the _"Auftragsverwaltung"_ and the _main_ have access to the timer. The _Parser_ and the _WifiService_ do not have any interraction with it. 
