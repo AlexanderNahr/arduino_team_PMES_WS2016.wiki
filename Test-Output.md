@@ -1,5 +1,18 @@
 # Finale tests/exploring receiver limitations
 
+## Summary
+Man sieht sehr deutlich, dass die Anzahl der Bestellungen heruntergeht mit steigender Anzahl an Bausteinen.
+
+```
+5 Bestellungen mit 6 Bausteinen
+4 Bestellungen mit 7 Bausteinen
+4 Bestellungen mit 8 Bausteinen
+3 Bestellungen mit 9 Bausteinen
+2 Bestellungen mit 10 Bausteinen
+1 Bestellung mit 12 Bausteinen
+1 Bestellung mit 20 Bausteinen
+```
+
 **Memory usage according to compiler in ALL cases:**
 Sketch uses 12,834 bytes (39%) of program storage space. Maximum is 32,256 bytes.
 Global variables use 991 bytes (48%) of dynamic memory, leaving 1,057 bytes for local variables. Maximum is 2,048 bytes.
