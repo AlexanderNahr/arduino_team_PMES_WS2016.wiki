@@ -21,7 +21,7 @@ Procedure:
 
 ***
 
-#Automated Test Setup
+##Automated Test Setup
 automated_test_w_TCP.ipynb is our automated test client.
 Program language: Python 3
 IDE: Jupyter Notebooks
@@ -41,6 +41,8 @@ The attached code does the following:
 - wait 3 seconds between each messages
 - read input buffer
 - print data received
+
+***
 
 ##Test case document -->** test_cases.txt
 
