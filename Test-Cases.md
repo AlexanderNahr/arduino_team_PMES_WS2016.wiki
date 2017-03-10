@@ -1,6 +1,6 @@
 This is a draft for a test case document for black box testing. 
 
-TCP IP client (e.g. [Hercules TCP client](http://www.hw-group.com/products/hercules/index_en.html)or preferably Android App) is required and Wifly module needs to be set up as described in another part of this Wiki.
+TCP IP client (e.g. [Hercules TCP client](http://www.hw-group.com/products/hercules/index_en.html)or preferably Android App) is required and Wifly module needs to be set up as described in another part of this Wiki. Further below an automated test version is described.
 
 Arduino needs to be connected to PC and Arduino Serial monitor should be running to see debug traces.
 
@@ -20,6 +20,29 @@ Procedure:
 
 
 ***
+
+#Automated Test Setup
+automated_test_w_TCP.ipynb is our automated test client.
+Program language: Python 3
+IDE: Jupyter Notebooks
+
+This is an automated test for our main application written in python using Jupyter Notebooks. Jupyter Notebooks are an IDE (not really IDE..) that runs Pythons/R/.. and is a quick way of writing modular code. [Downloadable here](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/). I am aware that you may not be familiar with Python and/or Jupyter. I just slapped this code together so we have a headstart with automated testing and I thought I share it with you.
+
+Follow the these steps when running the code:
+1. Connect PC to Wifi
+2. Program Arduino
+3. Open Arduino Serial Monitor
+4. Start test cases (this automated test)
+
+The attached code does the following:
+
+- Open TCP port
+- send test messages to IP address 1.2.3.4,
+- wait 3 seconds between each messages
+- read input buffer
+- print data received
+
+##Test case document -->** test_cases.txt
 
 ### Test Case 0: Connect as a client
 use TCP/IP client to connect to Wifi with IP 1.2.3.4 and port 2000.
